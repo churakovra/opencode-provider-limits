@@ -1,0 +1,52 @@
+{
+  "name": "opencode-provider-limits",
+  "version": "0.1.0",
+  "description": "OpenCode sidebar widget that shows the quota allowance left for your providers",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.tsx",
+    "./rpc": "./src/rpc.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "bun test && bun run typecheck"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "quota",
+    "limits",
+    "tui",
+    "codex",
+    "chatgpt"
+  ],
+  "license": "MIT",
+  "author": "churakovra",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/churakovra/opencode-provider-limits.git"
+  },
+  "homepage": "https://github.com/churakovra/opencode-provider-limits#readme",
+  "bugs": {
+    "url": "https://github.com/churakovra/opencode-provider-limits/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.5"
+  },
+  "devDependencies": {
+    "@opencode/theme": "^2.4.5",
+    "@opentui/core": "^0.9.17",
+    "@opentui/solid": "^0.9.17",
+    "@types/bun": "^1.4.5",
+    "solid-js": "^1.9.12",
+    "typescript": "^5.9.3"
+  }
+}
